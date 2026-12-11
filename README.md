@@ -26,14 +26,14 @@ If you use this project in your research, please cite:
 ```bibtex
 @inproceedings{naik2025urjashakti,
   title     = {Urja Shakti: A Digital Platform for Rooftop Solar Aggregation Using Satellite and Geospatial Intelligence},
-  author    = {Naik, Bhushan Suresh and Machado, Bliss Dexter and Khot, Tanish Vijay},
+  author    = {Bhushan Naik, Bliss Machado, Tanish Khot},
   booktitle = {Proceedings of the 10th International Conference on Advances in Energy Research (ICAER 2025)},
   publisher = {Springer},
   address   = {IIT Bombay, Mumbai, India},
   year      = {2025}
 }
 ```
-
+*National Award Recognized in India – Smart India Hackathon SIH'24*
 ## License
 
 © SafeWay Innovations. All rights reserved.
